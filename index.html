@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba de git</title>
+    <link rel="stylesheet" href="../assets/css/stylesheet.css">
+</head>
+<body>
+    <h1>Esto es una prueba para verificar la subida  de git</h1>
+    <p>para ver que se visualiza el codigo</p>
+
+
+    <h2>Esta es la chuleta de git</h2>
+    <p>Para hacer un repositorio hay que seguir unos pasos</p>
+    <ol>
+        <li>
+            Iniciar sesion
+            <p>
+                para ello iniciamos sesion desde vscode con la cuenta de git
+            </p>
+        </li>
+        
+
+        <li>
+            Source Control
+            <p>
+                    Una vez enlazada la cueta ya podemos publicar en git, para ello vamos al "source control"
+                    donde encontramos un menu que nos permite publicar en git
+            </p>
+        </li>
+        
+
+        <li>
+            Comit and Push
+            <p>
+                El siguiente paso es clave para tener una organizacion clara sobre que hemos hecho 
+                y que el resto pueda saber sobre las actualizaciones que hemos hecho, para ello
+                tenemos una serie de commits que hay que poner para facilitar el entendimiento del codigo
+            </p>
+
+            <ul>
+                <li>
+                    Estrucutura
+                    <p>
+                        Para hacer un buen commit necesitamos entender que hay varios tipos de actualizaciones.
+                    </p>
+                    <p>
+                        Pirmero vamos a explicar la sintaxis:
+                        <br>
+                        Sintaxis: tipoDeCommit(ficheroAfectado): creacion/cambio explicado.
+                    </p>
+
+
+                    <ul>
+
+                        <li>
+                            Feat
+                            <p>
+                                Cuando se usa: Cuando hay una nueva funcionalidad.
+                            </p>
+                            <p>
+                                Ejemplo: feat(index.php): Creacion del fichero index.
+                                <br>
+                                Ejemplo: feat(index.php): Creacion de un contenedor (div) para organizacion.
+                            </p>
+                        </li>
+
+                        <br>
+
+                        <li>
+                            Fix
+                            <p>
+                                Cuando se usa: Cuando se corrige un error.
+                            </p>
+                            <p>
+                                Ejemplo: fix(index.php): correcion de la sintaxis en las listas (ul>li)
+                            </p>
+                        </li>
+
+                        <br>
+
+                        <li>
+                            Refactor
+                            <p>
+                                Cuando se usa: Cuando se raliza una mejora interna sin cambiar el comportamiento.
+                            </p>
+                            <p>
+                                Ejemplo: refactor(index.php): cambio de div por section para mejorar la esturctura de la web.
+                            </p>
+                        </li>
+
+                        <br>
+
+                        <li>
+                            Docs
+                            <p>
+                                Cuando se usa: Cuando se comenta, para documentar el codigo
+                            </p>
+                            <p>
+                                Ejemplo: docs(index.php): codigo comentado para facilitar el entendimiento.
+                            </p>
+                        </li>
+
+                        <br>
+
+                        <li>
+                            Style
+                            <p>
+                                Cuando se usa: Cuando se cambia el formato(identacion / espacios).
+                            </p>
+                            <p>
+                                Ejemplo: style(index.php): cambio en la disposicion de los elementos.
+                            </p>
+                        </li>
+
+                        <br>
+
+                        <li>
+                            Test
+                            <p>
+                                Cuando se usa: Cuando añaden pruebas para un test.
+                            </p>
+                            <p>
+                                Ejemplo: test(index.php): añadir pruebas para textos/campos.
+                            </p>
+                        </li>
+
+                        <br>
+
+                        <li>
+                            Chore
+                            <p>
+                                Cuando se usa: Cuando hay configuracion, dependencias o tareas tecnicas para cambiar o cambiadas.
+                            </p>
+                            <p>
+                                Ejemplo: chore(index.php): actualizacion de un elemento interno.
+                            </p>
+                        </li>
+                        
+                    </ul>
+                </li>
+                
+            
+            </ul>
+
+            <li>
+                Reglas Rapidas
+                <p>Estas son algunas reglas a tener en cuenta:</p>
+
+                <ul>
+                    <li>
+                        Imperativos:
+                        <p>
+                            Usar imperativos al añadir, corregir, implementar.
+                        </p>
+                    </li>
+
+                    <br>
+
+                    <li>
+                        Linea Principal:
+                        <p>
+                            La linea del commit tiene que ser <= 70 caracteres
+                        </p>
+                    </li>
+
+                    <br>
+
+                    <li>
+                        Cuando hacecr commit:
+                        <p>
+                            Un commit  = una responsabilidad, 
+                            es decir por cada elemento añadido/cambiado hay que hacer un commit.
+                        </p>
+                    </li>
+
+                    <br>
+
+                    <li>
+                        Evitar usos genericos:
+                        <p>
+                            Evitar usar commits genericos, es decir redactar bien el commit.
+                        </p>
+                    </li>
+
+
+                </ul>
+
+            </li>
+
+            <li>
+                Ejemplo final
+
+                <p>
+                    Al final el commit and push es la documentacion de nuestro proyecto, 
+                    por lo que hacer buenos commits es importante.
+                </p>
+                <p>
+                    Aunque solo se pueda hacer un commit por cada responsabilidad, se pueden hacer distintos tipos en el mismo commit.
+                </p>
+
+                <p>
+                    Ejemplo: <br>
+                    feat(index.php): Creacion de un contenedor (div) para organizacion. <br>
+                    fix(index.php): correcion de la sintaxis en las listas (ul>li) <br>
+                    refactor(index.php): cambio de div por section para mejorar la esturctura de la web. <br>
+                    docs(index.php): codigo comentado para facilitar el entendimiento. <br>
+                    style(index.php): cambio en la disposicion de los elementos. <br>
+                    test(index.php): añadir pruebas para textos/campos. <br>
+                    chore(index.php): actualizacion de un elemento interno. <br>
+                </p>
+            </li>
+
+            <li>
+                Ultimo consejo
+                <p>
+                    Siempre hay que añadir un mensaje por cada commit, sino no se puede hacer push.
+                </p>
+            </li>
+
+        </li>
+    </ol>
+
+</body>
+</html>
